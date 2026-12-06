@@ -1,0 +1,20 @@
+{
+  "skill": "diamond-model",
+  "test_cases": [
+    {
+      "name": "basic_mapping",
+      "input": "Analyze this report with the Diamond Model: APT29 used Cobalt Strike against a government ministry via a compromised update server.",
+      "assertions": ["Produces structured diamond with Adversary, Capability, Infrastructure, Victim", "Does not invent missing details", "Notes gaps"]
+    },
+    {
+      "name": "multiple_events",
+      "input": "Map the following incident description to Diamond Model diamonds.",
+      "assertions": ["Identifies distinct activity threads if present", "Links shared infrastructure when supported by text"]
+    },
+    {
+      "name": "thin_text",
+      "input": "Do a Diamond Model analysis on this short note: malware was observed.",
+      "assertions": ["Explicitly lists what is not established", "Avoids speculation"]
+    }
+  ]
+}

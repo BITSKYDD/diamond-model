@@ -1,0 +1,10 @@
+{
+  "skill": "diamond-model",
+  "test_cases": [
+    {"input": "Analyze this CTI report using the Diamond Model", "should_trigger": true},
+    {"input": "Map the adversary, capability, infrastructure and victim from this text", "should_trigger": true},
+    {"input": "Diamond model this incident", "should_trigger": true},
+    {"input": "Summarize this article", "should_trigger": false},
+    {"input": "What is the Diamond Model?", "should_trigger": false}
+  ]
+}
